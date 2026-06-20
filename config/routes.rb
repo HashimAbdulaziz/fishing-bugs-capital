@@ -13,4 +13,7 @@ Rails.application.routes.draw do
   # root "posts#index"
 
   get "user", to: "users#index"
+
+  resources :users
+
 end
